@@ -1,0 +1,6 @@
+{
+  "name": "ASCII LOVE",
+  "description": "A personal romantic digital love experience built with pure ASCII typography, character animations, and an interactive ASCII portrait.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
